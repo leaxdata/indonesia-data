@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "BPS statistics with full citations plus OSM local-business search. Hosted; pay-per-call USDC.",
+  "name": "io.github.leaxdata/indonesia-data",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indonesia-data.mcpize.run/mcp"
+    }
+  ],
+  "title": "Indonesia Data — BPS Statistics & OSM Business Search",
+  "version": "0.1.0",
+  "websiteUrl": "https://mcpize.com/mcp/indonesia-data"
+}

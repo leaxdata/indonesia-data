@@ -1,0 +1,276 @@
+{
+  "status": "OK",
+  "data-availability": "available",
+  "last_update": "2024-10-02 08:49:20",
+  "subject": [
+    {
+      "val": 565,
+      "label": "Masyarakat Informasi"
+    }
+  ],
+  "var": [
+    {
+      "val": 70,
+      "label": "Persentase Penduduk Usia 5 tahun ke atas yang Pernah Mengakses Internet dalam 3 Bulan Terakhir Menurut Provinsi dan Jenis Kelamin",
+      "unit": null,
+      "subj": "Komunikasi",
+      "def": "",
+      "decimal": 2,
+      "note": "<p><br /></p><p>Sumber: BPS, Survei Sosial Ekonomi Nasional (Susenas).</p><p>Catatan: \n- Pembagi adalah total penduduk laki-laki/perempuan usia 5 tahun ke atas<br /></p><p><br /></p>"
+    }
+  ],
+  "turvar": [
+    {
+      "val": 211,
+      "label": "Laki-laki"
+    },
+    {
+      "val": 212,
+      "label": "Perempuan"
+    }
+  ],
+  "labelvervar": "38 Provinsi",
+  "vervar": [
+    {
+      "val": 1100,
+      "label": "ACEH"
+    },
+    {
+      "val": 1200,
+      "label": "SUMATERA UTARA"
+    },
+    {
+      "val": 1300,
+      "label": "SUMATERA BARAT"
+    },
+    {
+      "val": 1400,
+      "label": "RIAU"
+    },
+    {
+      "val": 1500,
+      "label": "JAMBI"
+    },
+    {
+      "val": 1600,
+      "label": "SUMATERA SELATAN"
+    },
+    {
+      "val": 1700,
+      "label": "BENGKULU"
+    },
+    {
+      "val": 1800,
+      "label": "LAMPUNG"
+    },
+    {
+      "val": 1900,
+      "label": "KEP. BANGKA BELITUNG"
+    },
+    {
+      "val": 2100,
+      "label": "KEP. RIAU"
+    },
+    {
+      "val": 3100,
+      "label": "DKI JAKARTA"
+    },
+    {
+      "val": 3200,
+      "label": "JAWA BARAT"
+    },
+    {
+      "val": 3300,
+      "label": "JAWA TENGAH"
+    },
+    {
+      "val": 3400,
+      "label": "DI YOGYAKARTA"
+    },
+    {
+      "val": 3500,
+      "label": "JAWA TIMUR"
+    },
+    {
+      "val": 3600,
+      "label": "BANTEN"
+    },
+    {
+      "val": 5100,
+      "label": "BALI"
+    },
+    {
+      "val": 5200,
+      "label": "NUSA TENGGARA BARAT"
+    },
+    {
+      "val": 5300,
+      "label": "NUSA TENGGARA TIMUR"
+    },
+    {
+      "val": 6100,
+      "label": "KALIMANTAN BARAT"
+    },
+    {
+      "val": 6200,
+      "label": "KALIMANTAN TENGAH"
+    },
+    {
+      "val": 6300,
+      "label": "KALIMANTAN SELATAN"
+    },
+    {
+      "val": 6400,
+      "label": "KALIMANTAN TIMUR"
+    },
+    {
+      "val": 6500,
+      "label": "KALIMANTAN UTARA"
+    },
+    {
+      "val": 7100,
+      "label": "SULAWESI UTARA"
+    },
+    {
+      "val": 7200,
+      "label": "SULAWESI TENGAH"
+    },
+    {
+      "val": 7300,
+      "label": "SULAWESI SELATAN"
+    },
+    {
+      "val": 7400,
+      "label": "SULAWESI TENGGARA"
+    },
+    {
+      "val": 7500,
+      "label": "GORONTALO"
+    },
+    {
+      "val": 7600,
+      "label": "SULAWESI BARAT"
+    },
+    {
+      "val": 8100,
+      "label": "MALUKU"
+    },
+    {
+      "val": 8200,
+      "label": "MALUKU UTARA"
+    },
+    {
+      "val": 9100,
+      "label": "PAPUA BARAT"
+    },
+    {
+      "val": 9200,
+      "label": "PAPUA BARAT DAYA"
+    },
+    {
+      "val": 9400,
+      "label": "PAPUA"
+    },
+    {
+      "val": 9500,
+      "label": "PAPUA SELATAN"
+    },
+    {
+      "val": 9600,
+      "label": "PAPUA TENGAH"
+    },
+    {
+      "val": 9700,
+      "label": "PAPUA PEGUNUNGAN"
+    },
+    {
+      "val": 9999,
+      "label": "INDONESIA"
+    }
+  ],
+  "tahun": [
+    {
+      "val": 123,
+      "label": "2023"
+    }
+  ],
+  "turtahun": [
+    {
+      "val": 0,
+      "label": "Tahun"
+    }
+  ],
+  "datacontent": {
+    "1100702111230": 63.49,
+    "1100702121230": 55.17,
+    "1200702111230": 72.9,
+    "1200702121230": 67.69,
+    "1300702111230": 71.1,
+    "1300702121230": 66.21,
+    "1400702111230": 74.87,
+    "1400702121230": 71.11,
+    "1500702111230": 71.85,
+    "1500702121230": 64.31,
+    "1600702111230": 69.39,
+    "1600702121230": 63.86,
+    "1700702111230": 68.94,
+    "1700702121230": 63.47,
+    "1800702111230": 72.59,
+    "1800702121230": 68.7,
+    "1900702111230": 72.41,
+    "1900702121230": 71.62,
+    "2100702111230": 87.43,
+    "2100702121230": 85.97,
+    "3100702111230": 88.04,
+    "3100702121230": 84.99,
+    "3200702111230": 75.26,
+    "3200702121230": 69.76,
+    "3300702111230": 73.65,
+    "3300702121230": 66.41,
+    "3400702111230": 80.67,
+    "3400702121230": 76.6,
+    "3500702111230": 70.27,
+    "3500702121230": 62.19,
+    "3600702111230": 75.07,
+    "3600702121230": 68.35,
+    "5100702111230": 78.32,
+    "5100702121230": 68.32,
+    "5200702111230": 66.81,
+    "5200702121230": 59.71,
+    "5300702111230": 53.92,
+    "5300702121230": 48.29,
+    "6100702111230": 69.6,
+    "6100702121230": 63.09,
+    "6200702111230": 73.77,
+    "6200702121230": 68.75,
+    "6300702111230": 75.03,
+    "6300702121230": 69.21,
+    "6400702111230": 82.07,
+    "6400702121230": 78.75,
+    "6500702111230": 77.89,
+    "6500702121230": 76.09,
+    "7100702111230": 63.99,
+    "7100702121230": 65.66,
+    "7200702111230": 58.69,
+    "7200702121230": 57.73,
+    "7300702111230": 68.94,
+    "7300702121230": 65.06,
+    "7400702111230": 67.43,
+    "7400702121230": 64.24,
+    "7500702111230": 62.81,
+    "7500702121230": 64.73,
+    "7600702111230": 61.69,
+    "7600702121230": 58.09,
+    "8100702111230": 59.66,
+    "8100702121230": 57.41,
+    "8200702111230": 55.17,
+    "8200702121230": 51.75,
+    "9100702111230": 62.46,
+    "9100702121230": 57.37,
+    "9400702111230": 31.26,
+    "9400702121230": 28.35,
+    "9999702111230": 72.07,
+    "9999702121230": 66.35
+  },
+  "related": null
+}
