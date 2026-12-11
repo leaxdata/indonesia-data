@@ -9,6 +9,10 @@
     }
   ],
   "title": "Indonesia Data — BPS Statistics & OSM Business Search",
-  "version": "0.1.0",
-  "websiteUrl": "https://mcpize.com/mcp/indonesia-data"
+  "version": "0.1.1",
+  "websiteUrl": "https://mcpize.com/mcp/indonesia-data",
+  "repository": {
+    "url": "https://github.com/leaxdata/indonesia-data",
+    "source": "github"
+  }
 }
